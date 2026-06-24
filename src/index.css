@@ -1,0 +1,21 @@
+/* src/index.css */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-fa: "Vazirmatn", sans-serif;
+}
+
+@plugin "daisyui";
+
+body {
+  font-family: var(
+    --font-sans
+  ); /* <-- اضافه کردن این خط برای اعمال اجباری فونت */
+  background-color: #0d1117;
+  color: #f0f6fc;
+}
